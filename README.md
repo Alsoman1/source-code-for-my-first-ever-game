@@ -1,1 +1,1 @@
-this game *trys not to laugh* its really bad
+The sourcecode.html is not the right source code. the Source code.txt is the right one
